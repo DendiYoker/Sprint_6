@@ -1,0 +1,1 @@
+Автоматизация тестирования web сайта https://qa-scooter.praktikum-services.ru/
